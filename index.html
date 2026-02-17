@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Хоттэй — доставка роллов в Ижевске</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo" href="#">Хоттэй</a>
+        <nav class="nav">
+          <a href="#menu">Меню</a>
+          <a href="#delivery">Доставка</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+        <a class="phone" href="tel:+73412223344">+7 (3412) 22-33-44</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero__inner">
+          <div>
+            <p class="badge">Работаем ежедневно 10:00–23:00</p>
+            <h1>Доставка роллов «Хоттэй» в Ижевске</h1>
+            <p class="hero__text">
+              Свежие роллы, горячие сеты и вок от 35 минут. Бесплатная доставка от 900 ₽ по городу.
+            </p>
+            <a class="btn" href="#menu">Выбрать роллы</a>
+          </div>
+          <div class="hero__card">
+            <h2>Акция недели</h2>
+            <p><strong>Сет «Ижевск»</strong> — 1290 ₽ вместо 1590 ₽</p>
+            <ul>
+              <li>Филадельфия классика</li>
+              <li>Калифорния с крабом</li>
+              <li>Запечённый угорь</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="menu container">
+        <div class="section-title">
+          <h2>Популярные роллы</h2>
+          <p>Выберите любимые позиции и соберите заказ за пару минут.</p>
+        </div>
+        <div id="menuGrid" class="menu__grid"></div>
+      </section>
+
+      <section id="delivery" class="delivery">
+        <div class="container delivery__inner">
+          <div>
+            <h2>Условия доставки</h2>
+            <ul>
+              <li>Доставляем по Ижевску от 35 минут</li>
+              <li>Бесплатно от 900 ₽, иначе 149 ₽</li>
+              <li>Самовывоз: ул. Пушкинская, 224</li>
+            </ul>
+          </div>
+          <div class="delivery__zones">
+            <h3>Зоны</h3>
+            <p>Центр, Устиновский, Металлург, Ленинский район.</p>
+            <p>Уточняйте время в отдалённые районы у оператора.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="cart" id="cart">
+      <h2>Ваш заказ</h2>
+      <ul id="cartItems" class="cart__items"></ul>
+      <div class="cart__summary">
+        <span>Итого:</span>
+        <strong id="cartTotal">0 ₽</strong>
+      </div>
+      <button id="checkoutBtn" class="btn btn--full">Оформить заказ</button>
+    </aside>
+
+    <footer id="contacts" class="footer">
+      <div class="container footer__inner">
+        <p>© 2026 «Хоттэй», Ижевск</p>
+        <p>Телефон: +7 (3412) 22-33-44</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
